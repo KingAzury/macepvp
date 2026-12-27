@@ -1,0 +1,23 @@
+name: Build MacePvP
+
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - run: bash ./gradlew build
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macepvp-1.0.0
+          path: build/libs/*.jar
