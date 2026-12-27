@@ -1,0 +1,7 @@
+1. Instale o JDK 25 (por exemplo o Temurin 25, em adoptium.net).
+2. Extraia este zip e abra um terminal dentro da pasta macepvp.
+3. Windows:  .\gradlew.bat build
+   Linux/Mac: chmod +x gradlew && ./gradlew build
+   (a primeira vez demora, porque baixa o Minecraft)
+4. O mod fica em build/libs/macepvp-1.0.0.jar
+5. Coloque esse jar e o Fabric API na pasta mods (no servidor e nos clientes).

@@ -1,0 +1,16 @@
+{
+	"schemaVersion": 1,
+	"id": "macepvp",
+	"version": "${version}",
+	"name": "Mace PvP",
+	"description": "Cooldown de 10s no smash da mace, stacks de 16 e Força II com o ovo do dragão.",
+	"environment": "*",
+	"entrypoints": { "main": ["macepvp.MacePvp"] },
+	"mixins": ["macepvp.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
